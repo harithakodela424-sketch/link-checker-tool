@@ -1,0 +1,12 @@
+login
+verify
+update
+secure
+account
+password
+bank
+prize
+free
+winner
+urgent
+suspended
